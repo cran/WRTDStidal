@@ -1,4 +1,4 @@
-918ca22f493c9ec1823f93bc32def758 *DESCRIPTION
+790060e058f68d772fbc2db880d4b1ea *DESCRIPTION
 bc27047e48285b1d893a556b8f557549 *NAMESPACE
 ea8135bd35df365decba2c96ec7ff42d *R/aiccrq.R
 785638a7fd287668b25b1885ceb42ecf *R/all_sims.R
@@ -15,7 +15,7 @@ af42f22bb3ab1f77e4b68a085e3840d8 *R/fillpo.R
 3480f52bace8123ee33261ce150a0ced *R/fitmoplot.R
 057fec28a1952f2fd12e7f47fd34b469 *R/fitplot.R
 42143cc1a8270d195ac11eb9e4565b4d *R/getwts.R
-e65764d27b74bc1f4a76328809464398 *R/globalVariables.R
+9f2afa36bf3968d3f2c7a8a403dd5bb9 *R/globalVariables.R
 124d77109ddb8c59af16db12cf909c78 *R/goodfit.R
 98ed8b9bf0e3f6e82e82e0475c9718f0 *R/gradcols.R
 34ae150c69331e4af4074146ecc51d1d *R/gridplot.R
@@ -51,16 +51,16 @@ cfa92fddd4efd1de870155d06771813f *R/wrtdscv.R
 a719877f6e0693b84b51b1799df36af8 *R/wrtdstrnd.R
 87156220ace592168504f38c47f2c90e *R/wrtdstrnd_sk.R
 5278822ca3cde12b11d89d603a13ad04 *R/wtsplot.R
-014042434d3691f0f7327c7f7b5bce18 *build/vignette.rds
+5ff5412adfdee1de47cefc00307a3118 *build/vignette.rds
 89601a8b71430ef70df79ea5e4ad14d9 *data/chldat.RData
 3816cf25699c7ffc615384097b5eee22 *data/daydat.RData
 84e8d8adfb3ff483ef61eb8f0cbbb69f *data/tidfit.RData
 e5ebb5c6a32dbed50b55795fbe29c008 *data/tidfitmean.RData
 63fb378a6817a540f3bed530ba0ad96c *data/tidobj.RData
 d8490bde5e42528e3fe0897f09d16d50 *data/tidobjmean.RData
-aca0274c976f5c097ae4a3289fbb0339 *inst/doc/overview.R
+df91c013e9ce90c2a9713616aa5d1c49 *inst/doc/overview.R
 6481e74e5a4a009da5a12fcbe7e8c5f3 *inst/doc/overview.Rmd
-8e8e965ef14206b9736b8294607874df *inst/doc/overview.html
+9c009e8d95d9ab83e1e82221025e00b3 *inst/doc/overview.html
 b51b9ab37411f1f6212fa1efb685cd15 *man/aiccrq.Rd
 e94a905b88ca7460e5ce30dbf580362f *man/all_sims.Rd
 a58e91e1e6f4df1819233575ba2c94d0 *man/annual_agg.Rd
@@ -113,6 +113,6 @@ a0536e4c911e26f1ebba9f11961642cf *man/wrtdsrsd.Rd
 bf78644d6e1695583e6c03788ce65a69 *man/wtsplot.Rd
 6481e74e5a4a009da5a12fcbe7e8c5f3 *vignettes/overview.Rmd
 4c68a55c54728ac4b80f0945ebdc1cb5 *vignettes/overview_cache/html/__packages
-108a15b4faf3e5720e97103956d9aee9 *vignettes/overview_cache/html/unnamed-chunk-7_7d73d411e475c6fbc46739dc38143a81.RData
-4c6bd4ecc1b31da2763d8c4be2c518f7 *vignettes/overview_cache/html/unnamed-chunk-7_7d73d411e475c6fbc46739dc38143a81.rdb
-410cb079f85c1af758e222ee7b2e6dae *vignettes/overview_cache/html/unnamed-chunk-7_7d73d411e475c6fbc46739dc38143a81.rdx
+7c2b06a6404725e20a6ec8b5daec6435 *vignettes/overview_cache/html/unnamed-chunk-7_24e8ccbe24219139b291b69f081a57fc.RData
+8809a96282e2f59789a79fe28713a0f0 *vignettes/overview_cache/html/unnamed-chunk-7_24e8ccbe24219139b291b69f081a57fc.rdb
+d817c288d97c8802b289c379181f13d8 *vignettes/overview_cache/html/unnamed-chunk-7_24e8ccbe24219139b291b69f081a57fc.rdx

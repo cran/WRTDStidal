@@ -15,17 +15,17 @@ data(chldat)
 str(chldat)
 
 ## ----eval = F-----------------------------------------------------------------
-#  # load a fitted model, quantiles
-#  data(tidfit)
-#  
-#  # load a fitted model, mean
-#  data(tidfitmean)
-#  
-#  # or recreate the quanitile models from chldat
-#  tidfit <- modfit(chldat, tau = c(0.1, 0.5, 0.9))
-#  
-#  # or recreate the mean model from chldat
-#  tidfitmean <- modfit(chldat, resp_type = 'mean')
+# # load a fitted model, quantiles
+# data(tidfit)
+# 
+# # load a fitted model, mean
+# data(tidfitmean)
+# 
+# # or recreate the quanitile models from chldat
+# tidfit <- modfit(chldat, tau = c(0.1, 0.5, 0.9))
+# 
+# # or recreate the mean model from chldat
+# tidfitmean <- modfit(chldat, resp_type = 'mean')
 
 ## ----fig.height = 6, fig.width = 8--------------------------------------------
 # create a tidal object from a data frame, or use tidalmean function
@@ -59,39 +59,39 @@ mod <- modfit(chldat)
 mod <- modfit(chldat, resp_type = 'mean')
 
 ## ----message = FALSE, eval = FALSE--------------------------------------------
-#  # this is equivalent to running modfit
-#  # modfit is a wrapper for tidal, wrtds, respred, and resnorm functions
-#  
-#  # pipes from the dplyr (magrittr) package are used for simplicity
-#  library(dplyr)
-#  
-#  # quantile model
-#  mod <- tidal(chldat) %>%  # creates a tidal object
-#    wrtds %>% # creates wrtds interpolation grids
-#    respred %>% # get predictions from grids
-#    resnorm # get normalized predictions from grids
-#  
-#  # mean model
-#  mod <- tidalmean(chldat) %>%  # creates a tidal object
-#    wrtds %>% # creates wrtds interpolation grids
-#    respred %>% # get predictions from grids
-#    resnorm # get normalized predictions from grids
+# # this is equivalent to running modfit
+# # modfit is a wrapper for tidal, wrtds, respred, and resnorm functions
+# 
+# # pipes from the dplyr (magrittr) package are used for simplicity
+# library(dplyr)
+# 
+# # quantile model
+# mod <- tidal(chldat) %>%  # creates a tidal object
+#   wrtds %>% # creates wrtds interpolation grids
+#   respred %>% # get predictions from grids
+#   resnorm # get normalized predictions from grids
+# 
+# # mean model
+# mod <- tidalmean(chldat) %>%  # creates a tidal object
+#   wrtds %>% # creates wrtds interpolation grids
+#   respred %>% # get predictions from grids
+#   resnorm # get normalized predictions from grids
 
 ## ----eval = FALSE-------------------------------------------------------------
-#  ## fit the model and get predicted/normalized chlorophyll data
-#  # default median fit, quantile model
-#  # grids predicted across salinity range with ten values
-#  mod <- modfit(chldat)
-#  
-#  ## fit different quantiles and smaller interpolation grid
-#  mod <- modfit(chldat, tau = c(0.2, 0.8), flo_div = 5)
-#  
-#  ## fit with different window widths
-#  # half-window widths of one day, five years, and 0.3 salinity
-#  mod <- modfit(chldat, wins = list(1, 5, 0.3))
-#  
-#  ## suppress console output
-#  mod <- modfit(chldat, trace = FALSE)
+# ## fit the model and get predicted/normalized chlorophyll data
+# # default median fit, quantile model
+# # grids predicted across salinity range with ten values
+# mod <- modfit(chldat)
+# 
+# ## fit different quantiles and smaller interpolation grid
+# mod <- modfit(chldat, tau = c(0.2, 0.8), flo_div = 5)
+# 
+# ## fit with different window widths
+# # half-window widths of one day, five years, and 0.3 salinity
+# mod <- modfit(chldat, wins = list(1, 5, 0.3))
+# 
+# ## suppress console output
+# mod <- modfit(chldat, trace = FALSE)
 
 ## ----fig.height=4, fig.width=8, message=FALSE, warning=FALSE------------------
 # load data from the package for the example
